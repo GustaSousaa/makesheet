@@ -1,0 +1,24 @@
+{
+  "name": "makesheet",
+  "version": "1.0.0",
+  "description": "An web site to make rpg sheet",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GustaSousaa/makesheet.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/GustaSousaa/makesheet/issues"
+  },
+  "homepage": "https://github.com/GustaSousaa/makesheet#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
